@@ -1,0 +1,22 @@
+<Application
+    x:Class="AppointmentManagement.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:converters="using:AppointmentManagement.Converters">
+
+    <Application.Resources>
+        <ResourceDictionary>
+
+            <ResourceDictionary.MergedDictionaries>
+                <!-- 系统样式必须放这里！！！ -->
+                <XamlControlsResources xmlns="using:Microsoft.UI.Xaml.Controls"/>
+            </ResourceDictionary.MergedDictionaries>
+
+            <!-- 2. 转换器 直接放在这里，不要放进 MergedDictionaries -->
+            <converters:DateTimeToStringConverter x:Key="DateTimeToStringConverter"/>
+            <converters:BoolToStringConverter x:Key="BoolToStringConverter"/>
+
+        </ResourceDictionary>
+    </Application.Resources>
+
+</Application>

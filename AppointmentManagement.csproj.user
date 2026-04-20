@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>E:\Users\smxwa\source\repos\AppointmentManagement\Properties\PublishProfiles\win-x86.pubxml</_LastSelectedProfileId>
+    <ActiveDebugProfile>AppointmentManagement (Unpackaged)</ActiveDebugProfile>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x86'">
+    <DebuggerFlavor>ProjectDebugger</DebuggerFlavor>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Update="App.xaml">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="MainWindow.xaml">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="Package.appxmanifest">
+      <SubType>Designer</SubType>
+    </None>
+    <Page Update="Pages\WaitFollowUp\WaitPatients.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\Visit\RecentPatient.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\FollowUp\QueryPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\FollowUp\AddPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\Visit\QueryPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\Visit\AddPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\Appointment\QueryPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\Appointment\AddPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+</Project>

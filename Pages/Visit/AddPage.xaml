@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="AppointmentManagement.Pages.Visit.AddPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:AppointmentManagement.Pages.Visit"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <StackPanel  x:Name="MyMainGrid" Margin="20">
+        <TextBlock 
+            Text="就诊患者信息登记" 
+            FontSize="20" 
+            Margin="0 0 15 0" 
+            HorizontalAlignment="Center" 
+            TextAlignment="Center"/>
+        <Grid Margin="5 5">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock Grid.Column="0" Text="姓名："  Margin="5 5" VerticalAlignment="Center"/>
+            <TextBox Grid.Column="1" x:Name="txtName" PlaceholderText="姓名" Margin="5 5"/>
+            <TextBlock Grid.Column="2" Text="电话"   Margin="5 5" VerticalAlignment="Center"/>
+            <TextBox Grid.Column="3" x:Name="txtPhone" PlaceholderText="电话" Margin="5 5"/>
+        </Grid>
+        <Grid Margin="5 5">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock Grid.Column="0" Text="病历号："  Margin="5 5" VerticalAlignment="Center"/>
+            <TextBox Grid.Column="1" x:Name="txtMedicalNo" PlaceholderText="病历号" InputScope="Number" Margin="5 5"/>
+            <TextBlock Grid.Column="2" Text="就诊医生："   Margin="5 5" VerticalAlignment="Center"/>
+            <TextBox Grid.Column="3" x:Name="txtDoctor" PlaceholderText="就诊医生" Margin="5 5"/>
+        </Grid>
+        <Grid Margin="5 5">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock Grid.Column="0" Text="就诊类型："  Margin="5 5" VerticalAlignment="Center"/>
+            <ComboBox Grid.Column="1" x:Name="cboType" PlaceholderText="就诊类型" Margin="5 5">
+                <ComboBoxItem Content="线上"/>
+                <ComboBoxItem Content="线下" IsSelected="True"/>
+            </ComboBox>
+            <TextBlock Grid.Column="2" Text="处方天数："   Margin="5 5" VerticalAlignment="Center"/>
+            <TextBox Grid.Column="3" x:Name="txtPrescriptionDays" PlaceholderText="处方天数" InputScope="Number" Margin="5 5"/>
+            <TextBlock Grid.Column="4" Text="挂号费："   Margin="5 5" VerticalAlignment="Center"/>
+            <TextBox Grid.Column="5" x:Name="txtRegisterFee" PlaceholderText="挂号费" InputScope="Number" Margin="5 5"/>
+            <TextBlock Grid.Column="6" Text="退费情况："   Margin="5 5" VerticalAlignment="Center"/>
+            <ComboBox Grid.Column="7" x:Name="txtRefundStatus" PlaceholderText="退费情况" Margin="5 5">
+                <ComboBoxItem Content="已退费"/>
+                <ComboBoxItem Content="未退费" IsSelected="True"/>
+            </ComboBox>
+
+        </Grid>
+        <Grid Margin="5 5">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock  Grid.Column="0" Text="就诊时间："  Margin="5 5" VerticalAlignment="Center"/>
+            <DatePicker Grid.Column="1" x:Name="dtVisitTime" Margin="5 5" VerticalAlignment="Center" HorizontalAlignment="Stretch" YearFormat="{}{year.full}" MonthFormat="{}{month.integer}" DayFormat="{}{day.integer}"/>
+        </Grid>
+        <Button Content="保存" Click="BtnSave_Click" HorizontalAlignment="Right" Width="120" Margin="0 15"/>
+
+    </StackPanel>
+</Page>
